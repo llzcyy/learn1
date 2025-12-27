@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/code/c++/base/learn1/build",
+  "command": "C:\\App\\mingw64\\bin\\g++.exe   -g -std=gnu++11 -o CMakeFiles\\my_hello.dir\\src\\hello.cpp.obj -c C:\\code\\c++\\base\\learn1\\src\\hello.cpp",
+  "file": "C:/code/c++/base/learn1/src/hello.cpp",
+  "output": "CMakeFiles/my_hello.dir/src/hello.cpp.obj"
+}
+]

@@ -1,0 +1,24 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "shell",
+			"label": "task g++", //修改此项
+			"command": "C:\\App\\mingw64\\bin\\g++.exe",
+			"args": [
+				"-g",
+				// "${file}",
+				"${cwd}//src//*.cpp",  //编译的文件目录
+				"-o",
+				"${fileDirname}\\${fileBasenameNoExtension}.exe"
+			],
+			"options": {
+				"cwd": "C:\\App\\mingw64\\bin"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build"
+		}
+	]
+}
