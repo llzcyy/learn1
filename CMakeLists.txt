@@ -9,5 +9,6 @@ aux_source_directory(${PROJECT_SOURCE_DIR}/src SRCLIST)
 
 add_executable(my_hello
     ${SRCLIST}
+    
 )
 
